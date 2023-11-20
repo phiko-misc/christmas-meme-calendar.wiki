@@ -1,12 +1,11 @@
 # Pictures File Structure
 In the guide, we will show how the image file directory Structure works
 
-## From Root
-### Root
+## Root
 The root folder is `\src\images`
 In the root folder are all the category folders
 ![image](https://github.com/phiko-misc/christmas-meme-calendar/assets/18640250/41ace79d-cad2-41a0-99f6-8d66ef30b667)
-### Days + weekend
+## Days + weekend
 In the category folder lays all the days plus the weekend. <br>
 The folders of the days go from `1-24`. <br>
 ![image](https://github.com/phiko-misc/christmas-meme-calendar/assets/18640250/60096f85-cf73-4060-b9dc-cb043fc65f86)
@@ -15,7 +14,7 @@ All the day folders should have 4 pictures each and the names should be going fr
 The picture must be in jpg format. <br>
 ![image](https://github.com/phiko-misc/christmas-meme-calendar/assets/18640250/e037be36-4da0-446b-a482-86a15c5f1125)
 <br>
-### Weekend folder
+## Weekend folder
 The weekend folder have 5 folder going from 1 to 5.<br>
 ![image](https://github.com/phiko-misc/christmas-meme-calendar/assets/18640250/97da73e5-a23b-462a-89fe-33fff7333de7)
 <br>
