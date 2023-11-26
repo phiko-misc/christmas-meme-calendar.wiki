@@ -1,17 +1,17 @@
 # Add your own pictures and category
 In this guide, we will show you how you can add your own category and pictures
 ## Requirements
-* Python
 * 136 different meme pictures
 ## How-To
 1. **Clone the Repository**
 ```shell
 git clone https://github.com/your-username/christmas-meme-calendar.git
-cd christmas-meme-calendar/src
+cd christmas-meme-calendar
+npm i
 ```
-2. **Run python**
+2. **Run the command to create the folders**
 ```shell
-python ./createFolders.py
+npx create-image-folder -t [Name]
 ```
-3. **Answer the following questions**
-<br> Comming soon
+3. **You have now create the folders**
+Plsss read [Pictures-file-Structure](https://github.com/phiko-misc/christmas-meme-calendar/wiki/Pictures-file-Structure) for understading the dir structure
