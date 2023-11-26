@@ -14,4 +14,5 @@ npm i
 npx create-image-folder -t [Name]
 ```
 3. **You have now create the folders**
-Plsss read [Pictures-file-Structure](https://github.com/phiko-misc/christmas-meme-calendar/wiki/Pictures-file-Structure) for understading the dir structure
+
+Plsss read [Pictures-file-Structure](https://github.com/phiko-misc/christmas-meme-calendar/wiki/Pictures-file-Structure) for understading the dir structure, before you add picture to it.
